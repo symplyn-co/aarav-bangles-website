@@ -21,7 +21,7 @@ export const products: Product[] = [
     category: "Glass",
     image: product1,
     description: "Latest glass bangles in simple and stylish designs. Perfect for daily use and regular wear.",
-    code: "BP-GL-001",
+    code: "AB-GL-001",
   },
   {
     id: "2",
@@ -29,7 +29,7 @@ export const products: Product[] = [
     category: "Plastic",
     image: product2,
     description: "Colorful plastic bangles in trendy designs. Good quality and suitable for all occasions.",
-    code: "BP-PL-002",
+    code: "AB-PL-002",
   },
   {
     id: "3",
@@ -37,7 +37,7 @@ export const products: Product[] = [
     category: "Fancy",
     image: product3,
     description: "Attractive bangles set with modern designs. Perfect for functions and festive wear.",
-    code: "BP-FN-003",
+    code: "AB-FN-003",
   },
   {
     id: "4",
@@ -45,7 +45,7 @@ export const products: Product[] = [
     category: "Daily Wear",
     image: product4,
     description: "Simple and lightweight bangles for everyday use. Comfortable and easy to wear.",
-    code: "BP-DW-004",
+    code: "AB-DW-004",
   },
   {
     id: "5",
@@ -53,7 +53,7 @@ export const products: Product[] = [
     category: "Bridal",
     image: product5,
     description: "Beautiful bangles for weddings and special occasions. Stylish designs with good finish.",
-    code: "BP-BR-005",
+    code: "AB-BR-005",
   },
   {
     id: "6",
@@ -61,7 +61,7 @@ export const products: Product[] = [
     category: "Fancy",
     image: product6,
     description: "New trending bangles in different styles and colors. Best for both retail and bulk orders.",
-    code: "BP-FN-006",
+    code: "AB-FN-006",
   },
 ];
 

@@ -86,7 +86,13 @@ const ProductDetailPage = () => {
                   <a
                     target="_blank"
                     href={`https://wa.me/918320148913?text=${encodeURIComponent(
-  `Hi, I'm interested in:\n${product.name} (${product.code})\nhttps://dh-bangles.symplyn.in/products/${product.id}`
+  `Hi, I'm interested in this product:
+
+${product.name}
+Code: ${product.code}
+
+View here:
+${window.location.origin}/products/${product.id}`
 )}`}
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-body text-sm font-medium px-8 py-3 rounded-sm hover:bg-gold-dark transition-colors duration-300 tracking-wide"
