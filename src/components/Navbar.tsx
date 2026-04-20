@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
+import navLogo from "@/assets/navlogo.png";
 
 const navLinks = [
   { label: "Home", to: "/" },
@@ -32,16 +33,26 @@ const Navbar = () => {
           : "bg-transparent"
       }`}
     >
-      <nav className="max-w-7xl mx-auto px-4 w-full flex items-center justify-between h-16 md:h-20">
-        <Link to="/" className="flex items-center gap-2">
-         <span
-  className={`font-logo text-xl md:text-2xl font-bold tracking-wide transition-colors duration-300 ${
-    scrolled ? "text-[#2C2C2C]" : "text-[#cec9b9]"
-  }`}
->
-  Mohit<span className="text-primary"> Bangles</span>
-</span>
-        </Link>
+      <nav className="max-w-7xl mx-auto px-4 w-full flex items-center justify-between h-16 md:h-16">
+        <Link to="/" className="flex items-end gap-3">
+
+  {/* Logo */}
+  <img
+    src={navLogo}
+    alt="Aarav Bangles logo"
+    className="h-6 md:h-8 w-auto object-contain"
+  />
+
+  {/* Text */}
+  <span
+    className={`font-logo text-xl md:text-2xl font-bold tracking-wide transition-colors duration-300 ${
+      scrolled ? "text-[#515151]" : "text-[#bbbbbb]"
+    } leading-none translate-y-[2px]`}
+  >
+    Aarav<span className="text-primary ml-1">Bangles</span>
+  </span>
+
+</Link>
 
         {/* Desktop */}
         <ul className="hidden md:flex items-center gap-8">

@@ -16,7 +16,7 @@ export default {
       fontFamily: {
         heading: ['"Playfair Display"', 'Georgia', 'serif'],
         body: ['Poppins', 'system-ui', 'sans-serif'],
-         logo: ['"Overlock SC"', 'serif'],
+         logo: ['Cinzel', 'serif'],
       },
       colors: {
         border: "hsl(var(--border))",

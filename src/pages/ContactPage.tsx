@@ -7,7 +7,7 @@ const ContactPage = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const text = `Name: ${form.name}%0APhone: ${form.phone}%0AMessage: ${form.message}`;
-    window.open(`https://wa.me/917600234489?text=${text}`, "_blank");
+    window.open(`https://wa.me/918320148913?text=${text}`, "_blank");
   };
 
   return (
@@ -15,8 +15,8 @@ const ContactPage = () => {
       {/* Header */}
       <section className="py-12 md:py-16 bg-secondary">
         <div className="container-luxury text-center">
-          <p className="font-body text-xs uppercase tracking-[0.3em] text-primary mb-3">Reach Out</p>
-          <h1 className="font-heading text-3xl md:text-4xl font-bold text-foreground">Contact Us</h1>
+          <p className="font-body text-xs uppercase tracking-[0.3em] text-primary mb-3">Connect With Us</p>
+          <h1 className="font-heading text-3xl md:text-4xl font-bold text-foreground">Send Enquiry</h1>
           <div className="w-16 h-0.5 bg-primary mx-auto mt-4" />
         </div>
       </section>
@@ -90,7 +90,7 @@ const ContactPage = () => {
                  <div>
   <h3 className="font-heading text-base font-semibold text-foreground">Our Showroom</h3>
   <p className="font-body text-sm text-muted-foreground mt-1">
-    Sant Kabir Road, Imitation Market, Rajkot, Gujarat
+    Sant Kabir Road, Rajkot, Gujarat 360003.
   </p>
 </div>
                 </div>
@@ -101,7 +101,7 @@ const ContactPage = () => {
                   </div>
                   <div>
                     <h3 className="font-heading text-base font-semibold text-foreground">Phone</h3>
-                    <p className="font-body text-sm text-muted-foreground mt-1">+91 76002 34489</p>
+                    <p className="font-body text-sm text-muted-foreground mt-1">+91 83201 48913</p>
                   </div>
                 </div>
 
@@ -111,7 +111,7 @@ const ContactPage = () => {
                   </div>
                   <div>
                     <h3 className="font-heading text-base font-semibold text-foreground">Email</h3>
-                    <p className="font-body text-sm text-muted-foreground mt-1">info@mohitbangles.com</p>
+                    <p className="font-body text-sm text-muted-foreground mt-1">aaraventerprise07@gmail.com</p>
                   </div>
                 </div>
 
@@ -122,7 +122,7 @@ const ContactPage = () => {
                  <div>
   <h3 className="font-heading text-base font-semibold text-foreground">Business Hours</h3>
   <p className="font-body text-sm text-muted-foreground mt-1">
-    Mon – Sat: 10:00 AM – 8:00 PM
+    Mon – Sat: 10:00 AM – 6:00 PM
   </p>
   <p className="font-body text-sm text-muted-foreground">
     Sunday: Closed
@@ -138,7 +138,7 @@ const ContactPage = () => {
                   Message us directly on WhatsApp for the fastest response.
                 </p>
                 <a
-                  href="https://wa.me/917600234489"
+                  href="https://wa.me/918320148913"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-body text-sm font-medium px-6 py-3 rounded-sm hover:bg-gold-dark transition-colors duration-300"

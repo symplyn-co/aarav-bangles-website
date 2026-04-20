@@ -2,10 +2,10 @@ import aboutCraft from "@/assets/about-craft.jpg";
 import AnimateOnScroll from "@/components/AnimateOnScroll";
 
 const values = [
-  { icon: "fas fa-gem", title: "Wide Variety", desc: "Different types of brass and plastic bangles available in multiple designs and styles." },
-  { icon: "fas fa-hand-sparkles", title: "Bulk Availability", desc: "Products available in bulk quantity, suitable for shops and resellers." },
-  { icon: "fas fa-heart", title: "Affordable Pricing", desc: "Reasonable pricing to suit all types of customers and business needs." },
-  { icon: "fas fa-award", title: "Trusted Shop", desc: "Known in Rajkot for variety, consistency, and reliable service." },
+  { icon: "fas fa-gem", title: "Wide Variety", desc: "A large collection of glass, plastic and fancy bangles in many modern and traditional designs." },
+  { icon: "fas fa-hand-sparkles", title: "Bulk Orders", desc: "Bangles available in bulk quantity, perfect for shop owners, resellers and wholesale buyers." },
+  { icon: "fas fa-heart", title: "Best Pricing", desc: "Good quality bangles at reasonable prices, suitable for all types of customers and businesses." },
+  { icon: "fas fa-award", title: "Trusted Shop", desc: "Well known in Rajkot for good variety, fast response and reliable service." },
 ];
 
 const AboutPage = () => {
@@ -15,7 +15,7 @@ const AboutPage = () => {
       <section className="py-12 md:py-16 bg-secondary">
         <div className="container-luxury text-center">
           <p className="font-body text-xs uppercase tracking-[0.3em] text-primary mb-3">Who We Are</p>
-          <h1 className="font-heading text-3xl md:text-4xl font-bold text-foreground">About Mohit Bangles</h1>
+          <h1 className="font-heading text-3xl md:text-4xl font-bold text-foreground">About Aarav Bangles</h1>
           <div className="w-16 h-0.5 bg-primary mx-auto mt-4" />
         </div>
       </section>
@@ -30,24 +30,26 @@ const AboutPage = () => {
               </div>
             </AnimateOnScroll>
            <AnimateOnScroll>
-  <p className="font-body text-xs uppercase tracking-[0.3em] text-primary mb-3">Our Shop</p>
+  <p className="font-body text-xs uppercase tracking-[0.3em] text-primary mb-3">
+    Our Shop
+  </p>
 
   <h2 className="font-heading text-2xl md:text-3xl font-bold text-foreground">
-    One Solution For All Bangles
+    Complete Bangles Collection
   </h2>
 
   <div className="w-12 h-0.5 bg-primary mt-4 mb-6" />
 
   <p className="font-body text-sm text-muted-foreground leading-relaxed">
-    Mohit Bangles is based in Rajkot and offers a wide range of brass and plastic bangles in different designs and sizes.
+    Aarav Bangles is based in Rajkot and offers a wide range of glass, plastic and fancy bangles in different styles, colors and sizes.
   </p>
 
   <p className="font-body text-sm text-muted-foreground leading-relaxed mt-4">
-    We provide options suitable for daily wear as well as bulk purchase for shops and resellers.
+    We provide bangles for daily wear, shop owners and bulk buyers with easy ordering and quick response on WhatsApp.
   </p>
 
   <p className="font-body text-sm text-muted-foreground leading-relaxed mt-4">
-    Our focus is to give good variety, proper finishing, and affordable pricing for all customers.
+    Our focus is to give latest designs, good quality and best pricing so customers always get the right product.
   </p>
 </AnimateOnScroll>
           </div>
@@ -83,10 +85,10 @@ const AboutPage = () => {
         <div className="container-luxury">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
             {[
-  { number: "10+", label: "Years in Business" },
-  { number: "500+", label: "Regular Customers" },
+  { number: "150+", label: "Happy Customers" },
   { number: "100+", label: "Design Options" },
-  { number: "100%", label: "Customer Satisfaction" },
+  { number: "4.9★", label: "Customer Rating" },
+  { number: "100%", label: "Quality Assurance" },
 ].map((stat) => (
               <AnimateOnScroll key={stat.label}>
                 <p className="font-heading text-3xl md:text-4xl font-bold text-primary">{stat.number}</p>
